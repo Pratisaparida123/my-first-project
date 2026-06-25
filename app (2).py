@@ -11,7 +11,8 @@ st.title("🚲 Bike Rental Demand Predictor")
 st.success("Model loaded successfully!")
 
 st.write("Expected Features:")
-st.write(feature_columns)import streamlit as st
+st.write(feature_columns)
+import streamlit as st
 import pandas as pd
 import joblib
 
